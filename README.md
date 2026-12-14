@@ -1,7 +1,5 @@
 # Intra-annotator dynamics
 
-*Marharyta Shvets*
-
 Most training data records what people say about a text: a label, a summary, an answer.
 We argue for a new kind of data: **how one reader's own reading changes over time.**
 The same reader cuts and labels the same text again, months later, and the changes are not noise.
@@ -21,7 +19,7 @@ What we found:
 - So a record of one reader over time shows something that a single label,
   or a vote of many people, cannot show.
 
-This repo has the paper ([arXiv:2610.04370](https://arxiv.org/abs/2610.04370), [PDF](paper/Shvets2026_boundaries_labels.pdf)) and all its data and code.
+This repo has all the data and code for the paper.
 One command runs everything and checks every number against the paper.
 
 ## Quick start
@@ -255,17 +253,4 @@ The texts are shared for academic research only.
 
 ## Citation
 
-Marharyta Shvets. *Boundaries Agree, Labels Do Not: Intra-Annotator Dynamics as a Kind of Training Data.* arXiv:2610.04370, 2026. https://arxiv.org/abs/2610.04370
-PDF: [`paper/Shvets2026_boundaries_labels.pdf`](paper/Shvets2026_boundaries_labels.pdf).
-
-```bibtex
-@misc{shvets2026boundaries,
-  author        = {Shvets, Marharyta},
-  title         = {Boundaries Agree, Labels Do Not: Intra-Annotator Dynamics as a Kind of Training Data},
-  year          = {2026},
-  eprint        = {2610.04370},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  url           = {https://arxiv.org/abs/2610.04370}
-}
-```
+Citation details are withheld for anonymous review.
